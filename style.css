@@ -1,0 +1,36 @@
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  .hero {
+  background-image: url('back\ ground.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 620px;
+  position: relative;
+}
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(16, 22, 181, 0.6), rgba(16,22,181,0.6), transparent);
+  z-index: 1; }
+.card-title {
+  font-weight: bold;
+
+  footer {
+  background-color: #000000; /* hitam */
+  color: #f9f3f3; /* teks hitam */
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+}
+
+
+

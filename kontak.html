@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontak Kami</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4">
+    <h2>Hubungi Kami</h2>
+    <form id="form-kontak" onsubmit="return validasiForm()">
+      <div class="mb-3">
+        <label for="nama" class="form-label">Nama</label>
+        <input type="text" class="form-control" id="nama" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="pesan" class="form-label">Pesan</label>
+        <textarea class="form-control" id="pesan" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success">Kirim</button>
+    </form>
+  </div>
+
+  <script>
+    function validasiForm() {
+      const nama = document.getElementById("nama").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const pesan = document.getElementById("pesan").value.trim();
+
+      if (nama.length < 3) {
+        alert("Nama minimal 3 karakter!");
+        return false;
+      }
+      if (!email.includes("@") || !email.includes(".")) {
+        alert("Format email tidak valid!");
+        return false;
+      }
+      if (pesan.length < 5) {
+        alert("Pesan terlalu singkat!");
+        return false;
+      }
+
+      alert("Terima kasih, pesan Anda telah dikirim!");
+      return false;
+    }
+  </script>
+</body>
+</html>
